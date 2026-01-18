@@ -1,0 +1,23 @@
+{
+  "name": "backened-2",
+  "version": "1.0.0",
+  "description": "backened demo",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jordanspears003-a11y/backened-2.git"
+  },
+  "author": "JORDAN KARIM",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jordanspears003-a11y/backened-2/issues"
+  },
+  "homepage": "https://github.com/jordanspears003-a11y/backened-2#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
